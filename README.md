@@ -14,6 +14,7 @@ A collection of extensions designed for [`astro-theme-thought-lite`](https://git
 | [`@tuyuritio/remark-spoiler`](packages/spoiler) | Remark plugin to process spoiler syntax. |
 | [`@tuyuritio/remark-abbreviation`](packages/abbreviation) | Remark plugin to process abbreviations. |
 | [`@tuyuritio/remark-attribute`](packages/attribute) | Remark plugin to inject HTML attributes. |
+| [`@tuyuritio/remark-math-display`](packages/math-display) | Remark plugin to promote `$$...$$` expressions to display math. |
 | [`@tuyuritio/identity`](packages/identity) | OAuth 2.0 and OpenID Connect client library. |
 
 ## Scripts
