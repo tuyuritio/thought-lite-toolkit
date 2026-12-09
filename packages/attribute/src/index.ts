@@ -6,7 +6,7 @@ import { visit } from "unist-util-visit";
 // Extend the unist `Data` interface to include `hProperties`.
 declare module "unist" {
 	interface Data {
-		hProperties?: Properties;
+		hProperties?: Properties | undefined;
 	}
 }
 

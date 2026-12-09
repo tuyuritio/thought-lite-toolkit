@@ -22,7 +22,6 @@
 		"build": "tsup src/index.ts --format esm --dts"
 	},
 	"devDependencies": {
-		"@types/mdast": "catalog:",
 		"@types/unist": "catalog:",
 		"rehype-stringify": "catalog:",
 		"remark-parse": "catalog:",
@@ -34,6 +33,7 @@
 		"unified": "catalog:"
 	},
 	"dependencies": {
+		"@types/mdast": "catalog:",
 		"micromark-extension-cjk-friendly-util": "^3.0.1",
 		"micromark-util-chunked": "^2.0.1",
 		"micromark-util-resolve-all": "^2.0.1",

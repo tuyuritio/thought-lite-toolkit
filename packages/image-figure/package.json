@@ -22,7 +22,6 @@
 		"build": "tsup src/index.ts --format esm --dts"
 	},
 	"devDependencies": {
-		"@types/hast": "catalog:",
 		"@types/mdast": "catalog:",
 		"@types/unist": "catalog:",
 		"rehype-parse": "catalog:",
@@ -35,6 +34,7 @@
 		"unified": "catalog:"
 	},
 	"dependencies": {
+		"@types/hast": "catalog:",
 		"hastscript": "catalog:",
 		"unist-builder": "catalog:",
 		"unist-util-visit": "catalog:"

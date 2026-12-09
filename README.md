@@ -38,7 +38,7 @@ Packages are versioned and published via [Changesets](https://github.com/changes
 
 npm Trusted Publishing (OIDC) can only be configured on an existing package. Before releasing a brand-new package:
 
-1. Publish a `0.0.0` placeholder locally (`npm login`, then `cd packages/<name> && pnpm publish --no-git-checks`).
+1. Publish a `0.0.0` placeholder locally (`npm login`, then `cd packages/<name> && pnpm publish --access public --no-git-checks`).
 2. Open `https://www.npmjs.com/package/<package-name>/access` and configure GitHub Actions Trusted Publisher for this repository (`release.yaml`).
 3. Follow the standard Changesets release steps above to publish the first real version with provenance.
 

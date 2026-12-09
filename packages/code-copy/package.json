@@ -25,7 +25,7 @@
 		"shiki": "catalog:"
 	},
 	"peerDependencies": {
-		"shiki": "catalog:"
+		"shiki": "^3.22.0 || ^4.0.0"
 	},
 	"dependencies": {
 		"hastscript": "catalog:"

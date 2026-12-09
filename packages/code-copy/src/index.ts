@@ -3,12 +3,12 @@
 import { h } from "hastscript";
 import type { ShikiTransformer } from "shiki";
 
-interface Options {
+export interface Options {
 	/**
 	 * Duration in milliseconds for the "copied" state visual feedback after clicking the copy button.
 	 * @default 1500
 	 */
-	duration: number;
+	duration?: number;
 }
 
 /**
@@ -17,7 +17,7 @@ interface Options {
  * @param options.duration - Duration in milliseconds for the "copied" state visual feedback
  * @returns ShikiTransformer that injects copy button into code blocks
  */
-const transformer: (options?: Options) => ShikiTransformer = ({ duration } = { duration: 1500 }) => ({
+export const transformer: (options?: Options) => ShikiTransformer = ({ duration = 1500 } = {}) => ({
 	name: "code-copy-button",
 	// Transform the pre element by adding a copy button and wrapping it in a container
 	root(node): void {

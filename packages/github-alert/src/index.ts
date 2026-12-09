@@ -4,7 +4,7 @@ import type { Plugin, Transformer } from "unified";
 import { u } from "unist-builder";
 import { visit } from "unist-util-visit";
 
-interface Options {
+export interface Options {
 	/**
 	 * Format for the alert type display.
 	 *
@@ -14,7 +14,7 @@ interface Options {
 	 *
 	 * @default "capitalize"
 	 */
-	typeFormat: "capitalize" | "uppercase" | "original";
+	typeFormat?: "capitalize" | "uppercase" | "original";
 }
 
 // Extend mdast types to include properties for custom rendering
@@ -61,7 +61,7 @@ const REGEX_ALERT = /^\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\][\t\p{Zs}]*((?:.*
  * > This is a note alert
  * ```
  */
-export const plugin: Plugin<[Options?], Root> = ({ typeFormat } = { typeFormat: "capitalize" }) => {
+export const plugin: Plugin<[Options?], Root> = ({ typeFormat = "capitalize" } = {}) => {
 	const transformer: Transformer<Root> = tree => {
 		visit(tree, "blockquote", node => {
 			// Check if blockquote starts with text that could be an alert

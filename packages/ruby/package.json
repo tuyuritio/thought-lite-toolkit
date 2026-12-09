@@ -22,8 +22,6 @@
 		"build": "tsup src/index.ts --format esm --dts"
 	},
 	"devDependencies": {
-		"@types/mdast": "catalog:",
-		"@types/unist": "catalog:",
 		"rehype-stringify": "catalog:",
 		"remark-parse": "catalog:",
 		"remark-rehype": "catalog:",
@@ -33,6 +31,8 @@
 		"unified": "catalog:"
 	},
 	"dependencies": {
+		"@types/mdast": "catalog:",
+		"@types/unist": "catalog:",
 		"mdast-util-find-and-replace": "catalog:",
 		"unist-builder": "catalog:"
 	}

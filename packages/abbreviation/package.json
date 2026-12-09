@@ -22,12 +22,12 @@
 		"build": "tsup src/index.ts --format esm --dts"
 	},
 	"dependencies": {
+		"@types/mdast": "catalog:",
 		"@types/unist": "catalog:",
 		"mdast-util-find-and-replace": "catalog:",
 		"unist-util-visit": "catalog:"
 	},
 	"devDependencies": {
-		"@types/mdast": "catalog:",
 		"rehype-stringify": "catalog:",
 		"remark-parse": "catalog:",
 		"remark-rehype": "catalog:",

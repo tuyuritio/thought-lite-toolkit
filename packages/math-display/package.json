@@ -22,11 +22,11 @@
 		"build": "tsup src/index.ts --format esm --dts"
 	},
 	"dependencies": {
+		"@types/mdast": "catalog:",
 		"unist-util-visit": "catalog:"
 	},
 	"devDependencies": {
 		"@types/hast": "catalog:",
-		"@types/mdast": "catalog:",
 		"@types/unist": "catalog:",
 		"mdast-util-math": "^3.0.0",
 		"rehype-katex": "^7.0.1",
