@@ -1,6 +1,6 @@
 {
 	"name": "@tuyuritio/remark-math-display",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Remark plugin to promote $$...$$ expressions to display math.",
 	"license": "GPL-3.0-or-later",
 	"author": "tuyuritio",
